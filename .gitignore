@@ -1,0 +1,3 @@
+.coop/
+__pycache__/
+*.py[cod]
